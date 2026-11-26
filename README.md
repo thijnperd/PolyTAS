@@ -42,3 +42,5 @@ PolyTAS is a Chrome MV3 extension that provides an input editor for PolyTrack. I
 
 ## Standalone Version
 The `standalone/` folder contains the original single-page HTML editor. It is kept for reference and does not use a real PiP window.
+
+More tools at [thijnperd.github.io](https://thijnperd.github.io/).
